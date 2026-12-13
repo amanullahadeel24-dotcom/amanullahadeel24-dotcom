@@ -1,16 +1,17 @@
-## Hi there 👋
+# Amanullah Adeel
 
-<!--
-**amanullahadeel24-dotcom/amanullahadeel24-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I develop NOVA AI ONE business software for Windows and Android, with applications for schools, clinics, pharmacies, retailers, and other businesses.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| NOVA SCHOOL | Student records, attendance, fees, and school administration |
+| NOVA MEDICAL | Patient records, clinic workflows, and prescription printing |
+| NOVA PHARMACY | Barcode sales, medicine inventory, and expiry tracking |
+| NOVA SUPERMARKET | Point of sale, purchasing, stock management, and receipts |
+| NOVA BUSINESS ERP | Sales, purchasing, inventory, and business accounts |
+
+[Official software downloads and release notes](https://github.com/amanullahadeel24-dotcom/nova-downloads) · [NOVA AI ONE website](https://www.novaaione.com/?lang=en) · [وب‌سایت دری](https://www.novaaione.com/?lang=fa)
+
+For product and collaboration inquiries, use the [NOVA AI ONE contact page](https://www.novaaione.com/?lang=en#contact).
