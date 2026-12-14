@@ -1,7 +1,8 @@
 <div align="center">
 
-# NOVA AI ONE
-### Tomorrow's Technology, Available Today
+<img src="./assets/nova-profile-banner.svg" alt="NOVA AI ONE — Tomorrow’s Technology, Available Today" width="100%" />
+
+### AI-assisted development · Remote collaboration · Open-source contributions
 
 **Amanullah Adeel · Founder & AI-Assisted Software Developer · Afghanistan**
 
