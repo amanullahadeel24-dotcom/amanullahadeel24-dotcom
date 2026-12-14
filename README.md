@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/nova-profile-banner.svg" alt="NOVA AI ONE — Tomorrow’s Technology, Available Today" width="100%" />
+<img src="./assets/nova-profile-banner.jpg" alt="NOVA AI ONE — Tomorrow’s Technology, Available Today" width="100%" />
 
 ### AI-assisted development · Remote collaboration · Open-source contributions
 
